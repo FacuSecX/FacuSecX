@@ -13,6 +13,7 @@
   <a href="https://github.com/FacuSecX?tab=followers"><img src="https://img.shields.io/github/followers/FacuSecX?label=FOLLOWERS&amp;style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=18111f&amp;color=9333ea" alt="Seguidores" /></a>
   <a href="https://github.com/FacuSecX?tab=repositories"><img src="https://img.shields.io/badge/EXPLORAR-MIS_PROYECTOS-d946ef?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=18111f" alt="Mis proyectos" /></a>
   <br /><br />
+  <a href="https://facusecx.github.io/"><img src="https://img.shields.io/badge/PORTAFOLIO-facusecx.github.io-9333ea?style=for-the-badge&amp;logo=githubpages&amp;logoColor=white&amp;labelColor=18111f" alt="Visitar mi portafolio" /></a>
   <a href="https://t.me/FacuSecX"><img src="https://img.shields.io/badge/TELEGRAM-%40FacuSecX-a855f7?style=for-the-badge&amp;logo=telegram&amp;logoColor=white&amp;labelColor=18111f" alt="Contactame por Telegram" /></a>
 </div>
 
