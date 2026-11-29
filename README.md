@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&amp;height=180&amp;color=0:581c87,100:c026d3&amp;text=FacuSecX&amp;fontSize=75&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=50" width="750" alt="FacuSecX" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&amp;height=180&amp;color=0:581c87,100:c026d3&amp;text=FacuSecX&amp;fontSize=75&amp;fontColor=9B72CF&amp;animation=fadeIn&amp;fontAlignY=50" width="750" alt="FacuSecX" />
   <p><strong>Ciberseguridad · Automatización de sistemas · Administración de datos</strong></p>
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=26&amp;duration=2800&amp;pause=1200&amp;color=C084FC&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=70&amp;lines=Hello+World;Ciberseguridad;Automatizaci%C3%B3n+de+sistemas;Administraci%C3%B3n+de+datos;Bienvenido+a+mi+perfil" width="850" alt="Hello World — presentación animada" />
   <br /><br />
